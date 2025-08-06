@@ -1,0 +1,81 @@
+body {
+  background-color: rgb(39, 38, 38);
+}
+
+h1 {
+  color: rgb(9, 212, 212);
+  text-align: center;
+}
+.Container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.card {
+  width: 500px;
+  height: 400px;
+  border: 2px white solid;
+  border-radius: 10px;
+}
+.input-field {
+  height: auto;
+  display: flex;
+  justify-content: center;
+}
+.input-field input {
+  width: 350px;
+  height: 30px;
+  margin-right: 10px;
+  font-size: large;
+}
+.input-feild button {
+  padding: 5px;
+  width: 100px;
+  font-size: large;
+}
+.todo-contents {
+  margin-top: 30px;
+  height: 250px;
+  width: 500px;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+}
+.content {
+  display: flex;
+  justify-content: center;
+  width: 400px;
+  height: 30px;
+  margin: 5px;
+  padding: 5px;
+  border-radius: 5px;
+  background-color: rgb(255, 255, 255);
+}
+.field {
+  margin-left: 10px;
+  margin-right: 10px;
+  font-size: large;
+  color: rgb(19, 42, 42);
+  /* font-weight: 600; */
+  width: 250px;
+  height: 20px;
+  border-radius: 5px;
+  padding: 5px;
+}
+.content button {
+  margin-right: 5px;
+  padding: 5px;
+}
+#delete:hover {
+  background: rgb(157, 26, 26);
+  color: azure;
+}
+#edit:hover {
+  background: rgb(4, 66, 147);
+  color: azure;
+}
+#add:hover {
+  background: rgb(3, 130, 3);
+  color: azure;
+}
